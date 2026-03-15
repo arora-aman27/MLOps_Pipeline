@@ -1,0 +1,1 @@
+This Project basically helps to understand the E2E MLOps Flow from AI - Platform/DevOps perspective

@@ -1,0 +1,42 @@
+The 5 Core Automations We Are Building:
+
+1) Automated Model Training
+Whenever ML code changes:
+Git Push → CI Pipeline → Train Model
+
+
+2) Model Versioning
+Each trained model gets versioned & gets stored in SageMaker Model Registry.
+Ex: Model_v1, Model_v2
+
+Benefits:
+a) rollback
+b) audit
+c) experiment tracking
+
+
+3) Automated Model Deployment via CI-CD Approach
+
+
+4) Scalable Model Serving using K8s
+
+
+5) Monitoring & Retraining
+We monitor:
+a) API latency
+b) prediction accuracy
+c) CPU/memory
+d) drift
+
+If model degrades, trigger retraining pipeline
+
+
+
+Skills gained from this Project:
+
+1) ML containerization
+2) ML CI/CD
+3) Model registries
+4) ML monitoring
+5) Data pipelines
+6) Scalable inference systems
